@@ -135,6 +135,10 @@
   gap: 0.75rem;
 }
 
+.project-mcard-cta + .project-mcard-cta {
+  margin-left: 1.25rem;
+}
+
 [data-theme="dark"] .project-mcard-cta {
   color: var(--brand-orange);
 }
