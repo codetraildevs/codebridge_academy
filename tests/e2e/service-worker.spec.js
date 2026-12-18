@@ -106,8 +106,8 @@ test.describe('Service Worker — Fetch Handler', () => {
     await page.waitForTimeout(2000);
 
     // Open and fill registration form
-    // (banner CTA is a .announcement-cta button that opens registration)
-    const registerBtn = page.locator('.announcement-cta');
+    // (the navbar Register Now button opens registration)
+    const registerBtn = page.locator('.dreelio-pill-cta.btn-register');
     await expect(registerBtn).toBeVisible({ timeout: 10000 });
     await registerBtn.scrollIntoViewIfNeeded();
     await registerBtn.click({ force: true });
@@ -117,7 +117,7 @@ test.describe('Service Worker — Fetch Handler', () => {
       await expect(page.locator('#registrationModal')).toHaveClass(/active/, { timeout: 2500 });
     } catch {
       await page.evaluate(() => {
-        document.querySelector('.announcement-cta')
+        document.querySelector('.dreelio-pill-cta.btn-register')
           .dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
       });
       await expect(page.locator('#registrationModal')).toHaveClass(/active/, { timeout: 5000 });

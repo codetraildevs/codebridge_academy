@@ -146,6 +146,20 @@ Exit code is 0 only when every hard check passes, so it can gate CI.
 
 ## Hosting
 
+Production is served by Nginx on the VPS (see the [deployment guide](docs/vps-deployment-guide.md)).
+`docs/nginx-codebridge.conf` holds the directives for that server block: security headers,
+the www-to-apex redirect, the branded 404 page, and rules that keep repository files private.
+`netlify.toml` only applies to the Netlify backup.
+
+### Promotion banner
+
+The announcement bar at the top of the homepage carries the `hidden` attribute between
+promotions. To run a new one, update its text in `index.src.html` and the deadline in
+`js/script.js` (`startCountdown`), remove `hidden`, and run `npm run build`. The banner hides
+itself automatically once the deadline passes.
+
+### Netlify backup
+
 The project is also configured for deployment on **Netlify** (for redundancy/backup):
 - `netlify.toml` handles build configuration and caching headers
 - Netlify Forms handle form submissions automatically

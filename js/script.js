@@ -297,6 +297,11 @@ function formatPhoneInput(input) {
           bar.classList.add('expired');
           const cd = document.getElementById('announcementCountdown');
           if (cd) cd.innerHTML = '<span style="color:#F87171;font-weight:700;">Registration Closed</span>';
+          // A closed promotion next to a "Register Now" button looks stale:
+          // hide the banner once the deadline has passed.
+          bar.style.display = 'none';
+          const navbar = document.getElementById('navbar');
+          if (navbar) navbar.style.top = '0';
         }
         clearInterval(timerInterval);
       }
@@ -1952,13 +1957,18 @@ function formatPhoneInput(input) {
         if (cvIntro) cvIntro.style.opacity = '1';
       }
 
-      // Move track horizontally
-      const maxTranslate = (totalSlides - 1) * slideWidth;
-      const translateX = -sectionProgress * maxTranslate;
+      // Move track horizontally. Each slide holds still for the middle of
+      // its scroll segment and eases to the next one, so the reader never
+      // rests between two half-visible slides.
+      const position = sectionProgress * (totalSlides - 1);
+      const index = Math.min(Math.floor(position), totalSlides - 2);
+      const t = Math.min(Math.max((position - index - 0.3) / 0.4, 0), 1);
+      const eased = t * t * (3 - 2 * t);
+      const translateX = -(index + eased) * slideWidth;
       cvTrack.style.transform = `translate3d(${translateX}px, 0, 0)`;
 
       // Update progress bar
-      const activeSlide = Math.round(sectionProgress * (totalSlides - 1));
+      const activeSlide = Math.round(index + eased);
       const barWidth = 95;
       const barGap = 10;
       if (cvBar) {
