@@ -1858,6 +1858,18 @@ input, textarea, select {
   background: var(--bg-section);
 }
 
+.testimonial-card .testimonial-initials {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0057B8, #163B73);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
 .testimonial-card figcaption div {
   display: flex;
   flex-direction: column;
