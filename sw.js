@@ -1,4 +1,4 @@
-const CACHE_NAME = 'codebridge-v21';
+const CACHE_NAME = 'codebridge-v22';
 const ASSETS = [
   '/',
   '/index.html',
@@ -25,6 +25,7 @@ const ASSETS = [
   '/js/script.min.js',
   '/js/verify.js',
   '/assets/images/update_logo.webp',
+  '/assets/images/icon-192.png',
   '/assets/images/about_section_display.webp',
   '/assets/images/play_store_img_display.webp',
   '/assets/images/play_store_icon.webp',

@@ -44,13 +44,14 @@
     <link rel="stylesheet" href="css/projects.min.css">
     <link rel="stylesheet" href="css/services.min.css">
   </noscript>
-  <link rel="icon" href="assets/images/update_logo.webp" type="image/webp">
+  <link rel="icon" href="/assets/images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/icon-180.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0057B8">
 
   <!-- Structured Data: Organization, EducationalOrganization,
        ProfessionalService, WebSite, BreadcrumbList + Courses -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://codebridgecademy.com/#organization","name":"CodeBridge Academy","url":"https://codebridgecademy.com/","logo":"https://codebridgecademy.com/assets/images/og-image.jpg","description":"Software development company and practical technology training academy in Kigali, Rwanda.","telephone":"+250780494000","email":"info.codebridgeacademy@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gikondo, Merez 2, Kicukiro District","addressLocality":"Kigali","addressCountry":"RW"},"sameAs":["https://web.facebook.com/profile.php?id=61589739789431","https://x.com/CodeBridgeAcad","https://www.linkedin.com/codebridge-academy/","https://www.instagram.com/codebridgecademy/","https://www.youtube.com/@CodeBridgeAcademy","https://github.com/codetraildevs"]},{"@type":"EducationalOrganization","@id":"https://codebridgecademy.com/#academy","name":"CodeBridge Academy","url":"https://codebridgecademy.com/training.html","description":"Practical software development training academy in Kigali, Rwanda — web development, full stack, and career readiness programs.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"ProfessionalService","@id":"https://codebridgecademy.com/#software-services","name":"CodeBridge Academy — Software Development","url":"https://codebridgecademy.com/software-development.html","description":"Custom software development company in Kigali, Rwanda: web apps, mobile apps, business management systems, APIs, and cloud deployment.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"},"telephone":"+250780494000","areaServed":"Rwanda"},{"@type":"WebSite","@id":"https://codebridgecademy.com/#website","url":"https://codebridgecademy.com/","name":"CodeBridge Academy","publisher":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://codebridgecademy.com/"}]},{"@type":"Course","name":"Web Development Fundamentals","description":"HTML, CSS, JavaScript, Git/GitHub, and responsive design.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Full Stack Development","description":"React.js, Node.js/Express, PHP/Laravel, MySQL/MongoDB, APIs, and deployment.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Career &amp; Internship Readiness","description":"CV writing, LinkedIn optimization, GitHub portfolio, interview prep, and workplace communication.","provider":{"@id":"https://codebridgecademy.com/#academy"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://codebridgecademy.com/#organization","name":"CodeBridge Academy","url":"https://codebridgecademy.com/","logo":"https://codebridgecademy.com/assets/images/icon-512.png","description":"Software development company and practical technology training academy in Kigali, Rwanda.","telephone":"+250780494000","email":"info.codebridgeacademy@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gikondo, Merez 2, Kicukiro District","addressLocality":"Kigali","addressCountry":"RW"},"sameAs":["https://web.facebook.com/profile.php?id=61589739789431","https://x.com/CodeBridgeAcad","https://www.linkedin.com/codebridge-academy/","https://www.instagram.com/codebridgecademy/","https://www.youtube.com/@CodeBridgeAcademy","https://github.com/codetraildevs"]},{"@type":"EducationalOrganization","@id":"https://codebridgecademy.com/#academy","name":"CodeBridge Academy","url":"https://codebridgecademy.com/training.html","description":"Practical software development training academy in Kigali, Rwanda — web development, full stack, and career readiness programs.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"ProfessionalService","@id":"https://codebridgecademy.com/#software-services","name":"CodeBridge Academy — Software Development","url":"https://codebridgecademy.com/software-development.html","description":"Custom software development company in Kigali, Rwanda: web apps, mobile apps, business management systems, APIs, and cloud deployment.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"},"telephone":"+250780494000","areaServed":"Rwanda"},{"@type":"WebSite","@id":"https://codebridgecademy.com/#website","url":"https://codebridgecademy.com/","name":"CodeBridge Academy","publisher":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://codebridgecademy.com/"}]},{"@type":"Course","name":"Web Development Fundamentals","description":"HTML, CSS, JavaScript, Git/GitHub, and responsive design.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Full Stack Development","description":"React.js, Node.js/Express, PHP/Laravel, MySQL/MongoDB, APIs, and deployment.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Career &amp; Internship Readiness","description":"CV writing, LinkedIn optimization, GitHub portfolio, interview prep, and workplace communication.","provider":{"@id":"https://codebridgecademy.com/#academy"}}]}</script>
 </head>
 <body>
 
@@ -62,7 +63,10 @@
         <!-- ============================================
          BOOTCAMP HOLIDAY BANNER — Promotional (at top of navigation)
          ============================================ -->
-    <div class="announcement-bar" id="announcementBar">
+    <!-- Hidden: the Holiday Bootcamp 2026 registration closed on 15 Dec 2026.
+         For the next promotion, update the text and the deadline in
+         js/script.js (startCountdown), then remove the hidden attribute. -->
+    <div class="announcement-bar" id="announcementBar" hidden>
       <div class="announcement-inner">
         <div class="announcement-content">
           <span class="announcement-badge">
@@ -343,17 +347,17 @@
         <div class="about-mv-row">
           <div class="about-mv-card">
             <div class="about-mv-icon"><i class="fa-solid fa-bullseye"></i></div>
-            <h4 class="about-mv-title">Mission</h4>
+            <h3 class="about-mv-title">Mission</h3>
             <p class="about-mv-text">To equip learners with practical software development skills, real project experience, and career readiness needed to succeed in internships, employment, and technology innovation.</p>
           </div>
           <div class="about-mv-card">
             <div class="about-mv-icon"><i class="fa-solid fa-eye"></i></div>
-            <h4 class="about-mv-title">Vision</h4>
+            <h3 class="about-mv-title">Vision</h3>
             <p class="about-mv-text">To become a leading software development academy that transforms learners into confident, industry-ready professionals who create impactful digital solutions.</p>
           </div>
           <div class="about-mv-card">
             <div class="about-mv-icon"><i class="fa-solid fa-handshake"></i></div>
-            <h4 class="about-mv-title">Brand Promise</h4>
+            <h3 class="about-mv-title">Brand Promise</h3>
             <p class="about-mv-text">At CodeBridge Academy, every learner gains practical skills, builds real projects, and moves closer to internship and career success.</p>
           </div>
         </div>
@@ -1583,7 +1587,7 @@
 
         <div class="footer-links-group">
           <div class="footer-col">
-            <h4>Programs</h4>
+            <h3>Programs</h3>
             <ul>
               <li><a href="training.html">Training Programs</a></li>
               <li><a href="internships.html">Internships</a></li>
@@ -1592,7 +1596,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Company</h4>
+            <h3>Company</h3>
             <ul>
               <li><a href="software-development.html">Software Development</a></li>
               <li><a href="projects.html">Our Projects</a></li>
@@ -1602,7 +1606,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Resources</h4>
+            <h3>Resources</h3>
             <ul>
               <li><a href="verify.html">Verify Certificate</a></li>
               <li><a href="privacy-policy.html">Privacy Policy</a></li>

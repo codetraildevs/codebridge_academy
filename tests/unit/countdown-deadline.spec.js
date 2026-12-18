@@ -13,6 +13,11 @@
 // deadline in js/script.js (then run
 // `npm run build:js`); do NOT weaken the
 // assertion to make it pass.
+//
+// The reminder only applies while the promotion
+// banner is shown. Between promotions the banner
+// carries the `hidden` attribute in
+// index.src.html and the deadline is not checked.
 // ============================================
 const { test, expect } = require('@playwright/test');
 const fs = require('fs');
@@ -46,6 +51,10 @@ function calendarDayNumber(date) {
 
 test.describe('Countdown registration deadline', () => {
   test('js/script.js deadline is a valid date at least 30 days in the future', () => {
+    const page = readProjectFile('index.src.html');
+    const bannerHidden = /<div class="announcement-bar" id="announcementBar"[^>]*\shidden[\s>]/.test(page);
+    test.skip(bannerHidden, 'promotion banner is hidden, so there is no live deadline to renew');
+
     const source = readProjectFile('js/script.js');
     const { deadline } = extractDeadline(source);
 

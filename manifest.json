@@ -1,23 +1,24 @@
 {
   "name": "CodeBridge Academy",
   "short_name": "CodeBridge",
-  "description": "Practical software development training academy in Kigali, Rwanda.",
+  "description": "Software development company and practical technology training academy in Kigali, Rwanda.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#163B73",
   "icons": [
     {
-      "src": "assets/images/update_logo.webp",
+      "src": "/assets/images/icon-192.png",
       "sizes": "192x192",
-      "type": "image/webp",
-      "purpose": "maskable"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "assets/images/update_logo.webp",
+      "src": "/assets/images/icon-512.png",
       "sizes": "512x512",
-      "type": "image/webp",
-      "purpose": "maskable"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
