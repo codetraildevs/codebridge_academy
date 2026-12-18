@@ -6895,3 +6895,79 @@ fieldset.form-group > legend {
 .rounded-card { border-radius: var(--radius-xl); }
 .rounded-pill { border-radius: var(--radius-full); }
 .rounded-lg { border-radius: var(--radius-lg); }
+
+/* Verified graduates list (Graduates Working in Tech) */
+.grad-list {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.grad-list-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.35rem;
+}
+
+.grad-list-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.grad-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.grad-list a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.15rem;
+  height: 100%;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--bg-primary, #fff);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.grad-list a:hover,
+.grad-list a:focus-visible {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.grad-name {
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+.grad-id {
+  font-size: 0.75rem;
+  color: #0057B8;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .grad-list ul { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .grad-list ul { grid-template-columns: 1fr; }
+}
+
+[data-theme="dark"] .grad-id {
+  color: #93C5FD;
+}
