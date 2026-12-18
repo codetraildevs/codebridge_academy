@@ -661,3 +661,16 @@
 .btn-play-store i {
   font-size: 1.1rem;
 }
+
+/* Three projects fit side by side on desktop, so show them all at once
+   without the scroll arrows. With more than three, remove this block to
+   bring the carousel back. */
+@media (min-width: 1024px) {
+  .project-scroll-container .project-mcard {
+    width: calc((100% - 3rem) / 3);
+  }
+
+  .project-scroll-btn {
+    display: none;
+  }
+}
