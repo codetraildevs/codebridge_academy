@@ -1921,6 +1921,26 @@ function formatPhoneInput(input) {
   }
 
   /* ============================================
+     LEGAL PAGES — highlight the section being read
+     ============================================ */
+  const legalLinks = document.querySelectorAll('.legal-toc a[href^="#"]');
+  if (legalLinks.length && 'IntersectionObserver' in window) {
+    const byId = new Map([...legalLinks].map(link => [link.hash.slice(1), link]));
+    const setActive = (id) => legalLinks.forEach(link => {
+      const on = link === byId.get(id);
+      link.classList.toggle('is-active', on);
+      if (on) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+    });
+    const legalObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) setActive(entry.target.id); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    byId.forEach((link, id) => {
+      const section = document.getElementById(id);
+      if (section) legalObserver.observe(section);
+    });
+  }
+
+  /* ============================================
      CORE VALUES — Horizontal scroll (weevolveit style)
      ============================================ */
   const cvWrapper = document.getElementById('core-values');

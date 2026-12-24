@@ -1,4 +1,4 @@
-const CACHE_NAME = 'codebridge-v24';
+const CACHE_NAME = 'codebridge-v25';
 const ASSETS = [
   '/',
   '/forms.partial.min.html',
