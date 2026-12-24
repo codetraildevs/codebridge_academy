@@ -99,9 +99,9 @@ test.describe('Registration Form — 5-Step Modal', () => {
 // ============================================
 
 async function clickRegister(page) {
-  // Updated selector to match the refactored announcement bar UI
-  // Changed from .nav-cta.btn-register to .announcement-cta
-  const btn = page.locator('.announcement-cta');
+  // The navbar CTA is always present; the announcement bar is hidden
+  // between promotions, so its button can't be relied on.
+  const btn = page.locator('.dreelio-pill-cta.btn-register');
   await expect(btn).toBeVisible({ timeout: 10000 });
   await btn.scrollIntoViewIfNeeded();
   await btn.click({ force: true });
@@ -113,7 +113,7 @@ async function clickRegister(page) {
     await expect(page.locator('#registrationModal')).toHaveClass(/active/, { timeout: 2500 });
   } catch {
     await page.evaluate(() => {
-      document.querySelector('.announcement-cta')
+      document.querySelector('.dreelio-pill-cta.btn-register')
         .dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
     });
     await expect(page.locator('#registrationModal')).toHaveClass(/active/, { timeout: 5000 });

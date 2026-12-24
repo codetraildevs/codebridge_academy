@@ -44,13 +44,14 @@
     <link rel="stylesheet" href="css/projects.min.css">
     <link rel="stylesheet" href="css/services.min.css">
   </noscript>
-  <link rel="icon" href="assets/images/update_logo.webp" type="image/webp">
+  <link rel="icon" href="/assets/images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/icon-180.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0057B8">
 
   <!-- Structured Data: Organization, EducationalOrganization,
        ProfessionalService, WebSite, BreadcrumbList + Courses -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://codebridgecademy.com/#organization","name":"CodeBridge Academy","url":"https://codebridgecademy.com/","logo":"https://codebridgecademy.com/assets/images/og-image.jpg","description":"Software development company and practical technology training academy in Kigali, Rwanda.","telephone":"+250780494000","email":"info.codebridgeacademy@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Gikondo, Merez 2, Kicukiro District","addressLocality":"Kigali","addressCountry":"RW"},"sameAs":["https://web.facebook.com/profile.php?id=61589739789431","https://x.com/CodeBridgeAcad","https://www.linkedin.com/codebridge-academy/","https://www.instagram.com/codebridgecademy/","https://www.youtube.com/@CodeBridgeAcademy","https://github.com/codetraildevs"]},{"@type":"EducationalOrganization","@id":"https://codebridgecademy.com/#academy","name":"CodeBridge Academy","url":"https://codebridgecademy.com/training.html","description":"Practical software development training academy in Kigali, Rwanda — web development, full stack, and career readiness programs.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"ProfessionalService","@id":"https://codebridgecademy.com/#software-services","name":"CodeBridge Academy — Software Development","url":"https://codebridgecademy.com/software-development.html","description":"Custom software development company in Kigali, Rwanda: web apps, mobile apps, business management systems, APIs, and cloud deployment.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"},"telephone":"+250780494000","areaServed":"Rwanda"},{"@type":"WebSite","@id":"https://codebridgecademy.com/#website","url":"https://codebridgecademy.com/","name":"CodeBridge Academy","publisher":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://codebridgecademy.com/"}]},{"@type":"Course","name":"Web Development Fundamentals","description":"HTML, CSS, JavaScript, Git/GitHub, and responsive design.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Full Stack Development","description":"React.js, Node.js/Express, PHP/Laravel, MySQL/MongoDB, APIs, and deployment.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Career &amp; Internship Readiness","description":"CV writing, LinkedIn optimization, GitHub portfolio, interview prep, and workplace communication.","provider":{"@id":"https://codebridgecademy.com/#academy"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://codebridgecademy.com/#organization","name":"CodeBridge Academy","url":"https://codebridgecademy.com/","logo":"https://codebridgecademy.com/assets/images/icon-512.png","description":"Software development company and practical technology training academy in Kigali, Rwanda.","telephone":"+250780494000","email":"info@codebridgecademy.com","address":{"@type":"PostalAddress","streetAddress":"Gikondo, Merez 2, Kicukiro District","addressLocality":"Kigali","addressCountry":"RW"},"sameAs":["https://web.facebook.com/profile.php?id=61589739789431","https://x.com/CodeBridgeAcad","https://www.instagram.com/codebridgecademy/","https://www.youtube.com/@CodeBridgeAcademy","https://github.com/codetraildevs"]},{"@type":"EducationalOrganization","@id":"https://codebridgecademy.com/#academy","name":"CodeBridge Academy","url":"https://codebridgecademy.com/training.html","description":"Practical software development training academy in Kigali, Rwanda — web development, full stack, and career readiness programs.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"ProfessionalService","@id":"https://codebridgecademy.com/#software-services","name":"CodeBridge Academy — Software Development","url":"https://codebridgecademy.com/software-development.html","description":"Custom software development company in Kigali, Rwanda: web apps, mobile apps, business management systems, APIs, and cloud deployment.","parentOrganization":{"@id":"https://codebridgecademy.com/#organization"},"telephone":"+250780494000","areaServed":"Rwanda"},{"@type":"WebSite","@id":"https://codebridgecademy.com/#website","url":"https://codebridgecademy.com/","name":"CodeBridge Academy","publisher":{"@id":"https://codebridgecademy.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://codebridgecademy.com/"}]},{"@type":"Course","name":"Web Development Fundamentals","description":"HTML, CSS, JavaScript, Git/GitHub, and responsive design.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Full Stack Development","description":"React.js, Node.js/Express, PHP/Laravel, MySQL/MongoDB, APIs, and deployment.","provider":{"@id":"https://codebridgecademy.com/#academy"}},{"@type":"Course","name":"Career &amp; Internship Readiness","description":"CV writing, LinkedIn optimization, GitHub portfolio, interview prep, and workplace communication.","provider":{"@id":"https://codebridgecademy.com/#academy"}}]}</script>
 </head>
 <body>
 
@@ -62,7 +63,10 @@
         <!-- ============================================
          BOOTCAMP HOLIDAY BANNER — Promotional (at top of navigation)
          ============================================ -->
-    <div class="announcement-bar" id="announcementBar">
+    <!-- Hidden: the Holiday Bootcamp 2026 registration closed on 15 Dec 2026.
+         For the next promotion, update the text and the deadline in
+         js/script.js (startCountdown), then remove the hidden attribute. -->
+    <div class="announcement-bar" id="announcementBar" hidden>
       <div class="announcement-inner">
         <div class="announcement-content">
           <span class="announcement-badge">
@@ -195,9 +199,9 @@
       </div>
 
       <div class="hero-trust-bar">
-        <span class="trust-item"><i class="fa-solid fa-check-circle"></i> 50+ Projects Built</span>
+        <span class="trust-item"><i class="fa-solid fa-check-circle"></i> Real Client Projects</span>
         <span class="trust-divider"></span>
-        <span class="trust-item"><i class="fa-solid fa-check-circle"></i> 500+ Learners Trained</span>
+        <span class="trust-item"><i class="fa-solid fa-check-circle"></i> Hands-On Training</span>
         <span class="trust-divider"></span>
         <span class="trust-item"><i class="fa-solid fa-check-circle"></i> Multiple Tech Domains</span>
       </div>
@@ -292,23 +296,23 @@
         </div>
         <div class="about-stats">
           <div class="about-stat">
-            <p class="about-stat-num">500+</p>
-            <p class="about-stat-label">Graduates Trained</p>
+            <p class="about-stat-num">Hands-On</p>
+            <p class="about-stat-label">Practical Training</p>
           </div>
           <div class="about-stat-divider"></div>
           <div class="about-stat">
-            <p class="about-stat-num">95%</p>
-            <p class="about-stat-label">Placement Rate</p>
+            <p class="about-stat-num">Real</p>
+            <p class="about-stat-label">Client Projects</p>
           </div>
           <div class="about-stat-divider"></div>
           <div class="about-stat">
-            <p class="about-stat-num">50+</p>
-            <p class="about-stat-label">Projects Delivered</p>
+            <p class="about-stat-num">Mentors</p>
+            <p class="about-stat-label">Industry Guidance</p>
           </div>
           <div class="about-stat-divider"></div>
           <div class="about-stat">
-            <p class="about-stat-num">6+</p>
-            <p class="about-stat-label">Years Building</p>
+            <p class="about-stat-num">Kigali</p>
+            <p class="about-stat-label">Rwanda Based</p>
           </div>
         </div>
       </div>
@@ -343,17 +347,17 @@
         <div class="about-mv-row">
           <div class="about-mv-card">
             <div class="about-mv-icon"><i class="fa-solid fa-bullseye"></i></div>
-            <h4 class="about-mv-title">Mission</h4>
+            <h3 class="about-mv-title">Mission</h3>
             <p class="about-mv-text">To equip learners with practical software development skills, real project experience, and career readiness needed to succeed in internships, employment, and technology innovation.</p>
           </div>
           <div class="about-mv-card">
             <div class="about-mv-icon"><i class="fa-solid fa-eye"></i></div>
-            <h4 class="about-mv-title">Vision</h4>
+            <h3 class="about-mv-title">Vision</h3>
             <p class="about-mv-text">To become a leading software development academy that transforms learners into confident, industry-ready professionals who create impactful digital solutions.</p>
           </div>
           <div class="about-mv-card">
             <div class="about-mv-icon"><i class="fa-solid fa-handshake"></i></div>
-            <h4 class="about-mv-title">Brand Promise</h4>
+            <h3 class="about-mv-title">Brand Promise</h3>
             <p class="about-mv-text">At CodeBridge Academy, every learner gains practical skills, builds real projects, and moves closer to internship and career success.</p>
           </div>
         </div>
@@ -835,7 +839,7 @@
           <!-- Project 1 -->
           <div class="project-mcard">
             <div class="project-mcard-image">
-              <img src="assets/images/play_store_img_display.webp" alt="Rwanda Traffic Rule app" loading="lazy">
+              <img src="assets/images/rwanda_traffic_rule_display.webp" alt="Rwanda Traffic Rule app screens: lessons, home and practice exams" loading="lazy">
             </div>
             <div class="project-mcard-body">
               <h3>Rwanda Traffic Rule</h3>
@@ -844,7 +848,7 @@
                 <span>Flutter</span><span>Dart</span><span>BLoC</span>
               </div>
               <a href="https://play.google.com/store/apps/details?id=com.trafficrules.rwanda.app" target="_blank" rel="noopener noreferrer" class="project-mcard-cta">
-                <span>View Case Study</span>
+                <span>Get the App</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
@@ -860,59 +864,26 @@
               <div class="project-mcard-tags">
                 <span>Node.js</span><span>React</span><span>MySQL</span>
               </div>
-              <a href="#" class="project-mcard-cta">
-                <span>View Case Study</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
+              <span class="project-mcard-cta"><span>Private Client System</span></span>
             </div>
           </div>
           <!-- Project 3 -->
           <div class="project-mcard">
             <div class="project-mcard-image">
-              <img src="assets/images/placeholder.svg" alt="Revenue Sharing App" loading="lazy">
+              <img src="assets/images/action_driving_school_dashboard.webp" alt="Action Driving School admin dashboard" loading="lazy">
             </div>
             <div class="project-mcard-body">
-              <h3>Revenue Sharing App</h3>
-              <p>Flutter application for managing revenue sharing by tracking user tasks and their associated earnings.</p>
+              <h3>Action Driving School</h3>
+              <p>Driving theory platform for Rwanda: a mobile app with real exam questions, road signs and mock tests in Kinyarwanda, English and French, a public website and an admin dashboard.</p>
               <div class="project-mcard-tags">
-                <span>Flutter</span><span>Dart</span><span>PDF</span>
+                <span>Mobile App</span><span>Website</span><span>Admin Dashboard</span>
               </div>
-              <a href="#" class="project-mcard-cta">
-                <span>View Case Study</span>
+              <a href="https://amategekoyumuhanda.rw/" target="_blank" rel="noopener noreferrer" class="project-mcard-cta">
+                <span>Visit Website</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
-            </div>
-          </div>
-          <!-- Project 4 -->
-          <div class="project-mcard">
-            <div class="project-mcard-image">
-              <img src="assets/images/placeholder.svg" alt="Job Exams Preparation" loading="lazy">
-            </div>
-            <div class="project-mcard-body">
-              <h3>Job Exams Preparation</h3>
-              <p>Full-stack job exam preparation platform for practicing job-related MCQs with payment integration.</p>
-              <div class="project-mcard-tags">
-                <span>PHP</span><span>Flutter</span><span>MySQLi</span>
-              </div>
-              <a href="#" class="project-mcard-cta">
-                <span>View Case Study</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-          <!-- Project 5 -->
-          <div class="project-mcard">
-            <div class="project-mcard-image">
-              <img src="assets/images/placeholder.svg" alt="Project Overwatch" loading="lazy">
-            </div>
-            <div class="project-mcard-body">
-              <h3>Project Overwatch</h3>
-              <p>AI-Agent Cyber Exposure &amp; Intelligence Platform built for a GDG Hackathon to secure Rwanda's FinTech ecosystem.</p>
-              <div class="project-mcard-tags">
-                <span>Node.js</span><span>AI Agent</span><span>Cybersecurity</span>
-              </div>
-              <a href="#" class="project-mcard-cta">
-                <span>View Case Study</span>
+              <a href="https://play.google.com/store/apps/details?id=com.drivingschoolrwandaapp" target="_blank" rel="noopener noreferrer" class="project-mcard-cta">
+                <span>Get the App</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
@@ -1278,83 +1249,6 @@
   </section>
 
   <!-- ============================================
-       10. TESTIMONIALS SECTION
-       ============================================ -->
-  <section class="section section-alt" id="testimonials">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="scroll-reveal-up" data-delay="0"><span class="section-label">Success Stories</span></div>
-        <div class="scroll-reveal-up" data-delay="100"><h2 class="section-title">What Our <span class="highlight">Graduates</span> Say</h2></div>
-        <p class="section-subtitle">Hear from our alumni who have transformed their careers through our programs.</p>
-      </div>
-
-      <!-- Featured testimonial -->
-      <div class="dreelio-featured-review reveal">
-        <p class="dreelio-featured-quote">&ldquo;CodeBridge Academy gave me the practical skills I needed to land my first internship. The hands-on projects and mentorship were game-changing.&rdquo;</p>
-        <div class="dreelio-featured-author">
-          <div class="dreelio-featured-avatar">JD</div>
-          <div class="dreelio-featured-info">
-            <p class="dreelio-featured-name">Jean Damascene</p>
-            <p class="dreelio-featured-role">Web Development Graduate</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Scrolling review ticker -->
-      <div class="dreelio-review-ticker reveal">
-        <div class="dreelio-ticker-track">
-          <div class="dreelio-review-card">
-            <p class="dreelio-review-text">&ldquo;Before joining, I struggled with theory-heavy learning. The real-world projects at CodeBridge helped me build confidence and a professional portfolio.&rdquo;</p>
-            <div class="dreelio-review-author">
-              <div class="dreelio-review-avatar">AM</div>
-              <div>
-                <p class="dreelio-review-name">Alice Mukamana</p>
-                <p class="dreelio-review-role">Full Stack Developer</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="dreelio-review-card">
-            <p class="dreelio-review-text">&ldquo;The career readiness program was exactly what I needed. From CV writing to interview prep, they prepared me for the real job market.&rdquo;</p>
-            <div class="dreelio-review-author">
-              <div class="dreelio-review-avatar">DN</div>
-              <div>
-                <p class="dreelio-review-name">David Niyonzima</p>
-                <p class="dreelio-review-role">Software Engineer</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="dreelio-review-card">
-            <p class="dreelio-review-text">&ldquo;CodeBridge's hands-on approach to learning React and Node.js gave me the confidence to build full-stack applications from scratch.&rdquo;</p>
-            <div class="dreelio-review-author">
-              <div class="dreelio-review-avatar">SN</div>
-              <div>
-                <p class="dreelio-review-name">Sylvie Nshimiyimana</p>
-                <p class="dreelio-review-role">Junior Developer</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="dreelio-review-card">
-            <p class="dreelio-review-text">&ldquo;The mentorship and real-world projects at CodeBridge helped me transition from a non-tech background into software development.&rdquo;</p>
-            <div class="dreelio-review-author">
-              <div class="dreelio-review-avatar">PK</div>
-              <div>
-                <p class="dreelio-review-name">Patrick Kwizera</p>
-                <p class="dreelio-review-role">Mobile Developer</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Duplicates of the four cards above are cloned by
-               js/script.js at runtime to keep the HTML payload small -->
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================
        11. TECH STACK SECTION
        ============================================ -->
   <section class="section" id="tech-stack">
@@ -1473,7 +1367,7 @@
             <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
             <div>
               <h3>Email</h3>
-              <a href="mailto:info.codebridgeacademy@gmail.com">info.codebridgeacademy@gmail.com</a>
+              <a href="mailto:info@codebridgecademy.com">info@codebridgecademy.com</a>
             </div>
           </div>
 
@@ -1498,7 +1392,6 @@
             <div class="social-links">
               <a href="https://web.facebook.com/profile.php?id=61589739789431" class="social-link" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
               <a href="https://x.com/CodeBridgeAcad" class="social-link" aria-label="Twitter / X" title="Twitter / X" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
-              <a href="https://www.linkedin.com/codebridge-academy/" class="social-link" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
               <a href="https://www.instagram.com/codebridgecademy/" class="social-link" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
               <a href="https://www.youtube.com/@CodeBridgeAcademy" class="social-link" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
               <a href="https://github.com/codetraildevs" class="social-link" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
@@ -1519,7 +1412,7 @@
         <figure class="testimonial-card reveal">
           <blockquote>"Real backend projects — PHP, MySQL, system design — got me job-ready. Every module ended with something I could show employers."</blockquote>
           <figcaption>
-            <img class="testimonial-photo" src="assets/images/placeholder.svg" alt="Gatete Eliot Doue" width="56" height="56" loading="lazy">
+            <span class="testimonial-photo testimonial-initials" aria-hidden="true">GE</span>
             <div>
               <strong>Gatete Eliot Doue</strong>
               <span>Software Dev Intern, 2026</span>
@@ -1530,7 +1423,7 @@
         <figure class="testimonial-card reveal">
           <blockquote>"Data structures and algorithms taught alongside real database development made tutorials-to-real-apps finally click."</blockquote>
           <figcaption>
-            <img class="testimonial-photo" src="assets/images/placeholder.svg" alt="Iyakaremye Ganza Herve" width="56" height="56" loading="lazy">
+            <span class="testimonial-photo testimonial-initials" aria-hidden="true">IG</span>
             <div>
               <strong>Iyakaremye Ganza Herve</strong>
               <span>Software Dev Intern, 2026</span>
@@ -1541,7 +1434,7 @@
         <figure class="testimonial-card reveal">
           <blockquote>"Building backend apps for real organizations during the program gave me the portfolio to pursue freelance work."</blockquote>
           <figcaption>
-            <img class="testimonial-photo" src="assets/images/placeholder.svg" alt="Muvunyi Patience" width="56" height="56" loading="lazy">
+            <span class="testimonial-photo testimonial-initials" aria-hidden="true">MP</span>
             <div>
               <strong>Muvunyi Patience</strong>
               <span>Software Dev Intern, 2026</span>
@@ -1549,6 +1442,21 @@
               </div>
           </figcaption>
         </figure>
+      </div>
+
+      <div class="grad-list reveal">
+        <h3 class="grad-list-title">More 2026 Software Development Interns</h3>
+        <p class="grad-list-sub">Every name links to its certificate record.</p>
+        <ul>
+          <li><a href="verify.html?id=CBA-2026-009"><span class="grad-name">Nsengiyumva Lee Joseph</span><span class="grad-id">CBA-2026-009</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-012"><span class="grad-name">Manirafasha Elias</span><span class="grad-id">CBA-2026-012</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-015"><span class="grad-name">Haniel Rucinga</span><span class="grad-id">CBA-2026-015</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-017"><span class="grad-name">Ndatimana Gisanura Clovis</span><span class="grad-id">CBA-2026-017</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-019"><span class="grad-name">Abizera Dieu Merci</span><span class="grad-id">CBA-2026-019</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-020"><span class="grad-name">Mugisha Christian</span><span class="grad-id">CBA-2026-020</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-023"><span class="grad-name">Tuyishimire Chadia</span><span class="grad-id">CBA-2026-023</span></a></li>
+          <li><a href="verify.html?id=CBA-2026-024"><span class="grad-name">Ishimwe Djibril</span><span class="grad-id">CBA-2026-024</span></a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -1574,7 +1482,6 @@
           <div class="footer-social">
             <a href="https://web.facebook.com/profile.php?id=61589739789431" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="https://x.com/CodeBridgeAcad" target="_blank" rel="noopener noreferrer" aria-label="X/Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="https://www.linkedin.com/codebridge-academy/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
             <a href="https://www.instagram.com/codebridgecademy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="https://www.youtube.com/@CodeBridgeAcademy" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
             <a href="https://github.com/codetraildevs" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
@@ -1583,7 +1490,7 @@
 
         <div class="footer-links-group">
           <div class="footer-col">
-            <h4>Programs</h4>
+            <h3>Programs</h3>
             <ul>
               <li><a href="training.html">Training Programs</a></li>
               <li><a href="internships.html">Internships</a></li>
@@ -1592,7 +1499,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Company</h4>
+            <h3>Company</h3>
             <ul>
               <li><a href="software-development.html">Software Development</a></li>
               <li><a href="projects.html">Our Projects</a></li>
@@ -1602,7 +1509,7 @@
           </div>
 
           <div class="footer-col">
-            <h4>Resources</h4>
+            <h3>Resources</h3>
             <ul>
               <li><a href="verify.html">Verify Certificate</a></li>
               <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -1615,7 +1522,7 @@
       <div class="footer-bottom">
         <p>&copy; 2026 CodeBridge Academy. All rights reserved.</p>
         <div class="footer-bottom-links">
-          <a href="mailto:info.codebridgeacademy@gmail.com">info.codebridgeacademy@gmail.com</a>
+          <a href="mailto:info@codebridgecademy.com">info@codebridgecademy.com</a>
           <span class="footer-dot"></span>
           <a href="tel:+250780494000">+250 780 494 000</a>
         </div>

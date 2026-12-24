@@ -20,6 +20,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = process.argv[2] || path.join(ROOT, 'sitemap.xml');
@@ -36,6 +37,20 @@ const PAGES = [
   { url: 'https://codebridgecademy.com/terms.html',                filePath: 'terms.html',                priority: 0.3, changefreq: 'yearly' },
 ];
 
+// Date of the last commit that changed the page. Google uses <lastmod> to
+// decide what to recrawl, but only trusts it when it is accurate, so omit it
+// when git has no answer rather than guessing. Needs full git history: a
+// shallow clone reports its one commit for every page.
+function lastModified(filePath) {
+  try {
+    return execFileSync('git', ['log', '-1', '--format=%cs', '--', filePath], {
+      cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+  } catch (err) {
+    return '';
+  }
+}
+
 function buildSitemap(pages) {
   const lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -45,6 +60,8 @@ function buildSitemap(pages) {
   for (const p of pages) {
     lines.push('  <url>');
     lines.push(`    <loc>${p.url}</loc>`);
+    const lastmod = lastModified(p.filePath);
+    if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
     lines.push(`    <changefreq>${p.changefreq}</changefreq>`);
     lines.push(`    <priority>${p.priority}</priority>`);
     lines.push('  </url>');

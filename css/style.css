@@ -26,7 +26,7 @@
   --color-primary-light: var(--brand-blue-light);
   --color-text: #0F172A;
   --color-text-secondary: #64748B;
-  --color-text-tertiary: #94A3B8;
+  --color-text-tertiary: #64748B;
   --color-accent: var(--brand-orange);
   --color-accent-rgb: var(--brand-orange-rgb);
   --color-accent-dark: var(--brand-orange-dark);
@@ -163,6 +163,7 @@ body {
   color: var(--color-text);
   line-height: 1.7;
   overflow-x: hidden;
+  overflow-x: clip;
   transition: background 0.4s ease, color 0.4s ease;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -1347,7 +1348,7 @@ input, textarea, select {
   padding: 0.5rem 1.1rem;
   border-radius: 6px;
   font-size: 0.9rem;
-  color: #6C7086;
+  color: #A6ADC8;
   cursor: default;
 }
 
@@ -1390,7 +1391,7 @@ input, textarea, select {
   padding: 0 0.85rem;
   font-size: 1rem;
   line-height: 1.65;
-  color: #45475A;
+  color: #9399B2;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1427,7 +1428,7 @@ input, textarea, select {
 .editor-code .punct { color: #6C7086; }
 .editor-code .prop { color: #89B4FA; }
 .editor-code .bool { color: #FAB387; }
-.editor-code .cmt { color: #585B70; font-style: italic; }
+.editor-code .cmt { color: #9399B2; font-style: italic; }
 
 /* Status bar */
 .editor-statusbar {
@@ -1438,7 +1439,7 @@ input, textarea, select {
   background: #181825;
   border-top: 1px solid rgba(255,255,255,0.06);
   font-size: 0.8rem;
-  color: #6C7086;
+  color: #A6ADC8;
 }
 
 .editor-statusbar span {
@@ -1857,6 +1858,18 @@ input, textarea, select {
   background: var(--bg-section);
 }
 
+.testimonial-card .testimonial-initials {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0057B8, #163B73);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
 .testimonial-card figcaption div {
   display: flex;
   flex-direction: column;
@@ -1991,7 +2004,7 @@ input, textarea, select {
 }
 
 .about-panel-1 .about-stat-label {
-  color: #64748B;
+  color: #475569;
 }
 
 .about-panel-1 .about-stat-divider {
@@ -2014,7 +2027,7 @@ input, textarea, select {
 }
 
 .about-panel-2 .about-small-label {
-  color: #F3761A;
+  color: #FED7AA;
 }
 
 .about-panel-2 .about-pill {
@@ -2273,7 +2286,7 @@ input, textarea, select {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.28em;
-  color: rgba(15, 23, 42, 0.5);
+  color: rgba(15, 23, 42, 0.75);
   margin-bottom: 1.25rem;
 }
 
@@ -2783,7 +2796,7 @@ input, textarea, select {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(255, 255, 255, 0.9);
   margin-bottom: 0.75rem;
 }
 
@@ -3794,6 +3807,7 @@ input, textarea, select {
   gap: 4rem;
 }
 
+.footer-col h3,
 .footer-col h4 {
   font-family: var(--font-heading);
   font-size: 0.82rem;
@@ -6693,6 +6707,13 @@ fieldset.form-group > legend {
   transform: translateY(0) translateX(0) scale(1);
 }
 
+/* On narrow screens, slide in vertically: a sideways offset pushes the
+   element past the viewport edge and lets the page pan horizontally. */
+@media (max-width: 768px) {
+  .reveal-left,
+  .reveal-right { transform: translateY(40px); }
+}
+
 /* Reduced motion: render the final state immediately — no translate
    offsets (which would overflow the viewport pre-reveal) and no
    opacity hiding, so content is never shifted or stuck invisible. */
@@ -6874,3 +6895,79 @@ fieldset.form-group > legend {
 .rounded-card { border-radius: var(--radius-xl); }
 .rounded-pill { border-radius: var(--radius-full); }
 .rounded-lg { border-radius: var(--radius-lg); }
+
+/* Verified graduates list (Graduates Working in Tech) */
+.grad-list {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.grad-list-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.35rem;
+}
+
+.grad-list-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.grad-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.grad-list a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.15rem;
+  height: 100%;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--bg-primary, #fff);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.grad-list a:hover,
+.grad-list a:focus-visible {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.grad-name {
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+.grad-id {
+  font-size: 0.75rem;
+  color: #0057B8;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .grad-list ul { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .grad-list ul { grid-template-columns: 1fr; }
+}
+
+[data-theme="dark"] .grad-id {
+  color: #93C5FD;
+}
